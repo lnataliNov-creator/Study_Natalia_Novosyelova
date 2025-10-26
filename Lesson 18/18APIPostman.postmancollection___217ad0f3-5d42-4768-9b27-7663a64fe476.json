@@ -1,0 +1,33 @@
+{
+	"info": {
+		"_postman_id": "5355f9d0-170d-4f8a-a1fa-5cffc622d09f",
+		"name": "Урок 18 ДЗ Тестування API за допомогою Postman Новосьолова Наталія",
+		"description": "### Welcome to Postman! This is your first collection. \n\nCollections are your starting point for building and testing APIs. You can use this one to:\n\n• Group related requests\n• Test your API in real-world scenarios\n• Document and share your requests\n\nUpdate the name and overview whenever you’re ready to make it yours.\n\n[Learn more about Postman Collections.](https://learning.postman.com/docs/collections/collections-overview/)",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "49432514",
+		"_collection_link": "https://lnataligr-7628574.postman.co/workspace/Natalia-NV's-Workspace~fdeed765-cc3a-4a45-82d4-fa7f89eb2d34/collection/49432514-5355f9d0-170d-4f8a-a1fa-5cffc622d09f?action=share&source=collection_link&creator=49432514"
+	},
+	"item": [],
+	"variable": [
+		{
+			"key": "userName",
+			"value": ""
+		},
+		{
+			"key": "petId",
+			"value": ""
+		},
+		{
+			"key": "Name",
+			"value": ""
+		},
+		{
+			"key": "Id",
+			"value": ""
+		},
+		{
+			"key": "userId",
+			"value": ""
+		}
+	]
+}

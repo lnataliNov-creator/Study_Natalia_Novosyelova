@@ -1,0 +1,37 @@
+﻿Урок 14
+Основи web (HTML, CSS). Кодування символів
+Домашнє завдання
+Новосьолова Наталія
+1. Обрати сайт для тестування: https://mcf.com.ua/ або https://petslike.ua/ 
+2. Знайти і завести у Jira 3 баги. 
+3. Написати чек ліст і 3 тест кейси для тестування функціоналу кошику на сайті. 
+https://petslike.ua/ 
+2 https://lnataligr-1758474798258.atlassian.net/jira/software/c/projects/STD/issues?jql=project+%3D+%22STD%22+ORDER+BY+created+DESC&atlOrigin=eyJpIjoiYzVmYjMyNDM0M2Q5NDk5MDhmODU4ZTk0NWY5ZmMxYTkiLCJwIjoiaiJ9
+
+
+3.
+https://docs.google.com/spreadsheets/d/1UK1MzTKWxZGxLOqzbvwJi0nOSt4R6vVJ4OgzxHslY3s/edit?usp=sharing
+Beet Sprout — детальніше заглибся в практику. 
+1. Виконай завдання попереднього рівня. 
+2. За допомогою Developer Tools визнач кодування символів, використаних на таких вебсторінках:
+* https://beetroot.academy
+<meta charset="utf-8">
+* https://microseniors76.com/
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+* https://www.tennis-warehouse.com/
+[a][b]
+* <meta charset="macintosh">
+<meta name="application-name" content="&nbsp;">
+* https://www.fidelity.com/
+<meta name="robots" content="noindex">[c][d]
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+
+
+[a]По цих двох це не те. Кодування завжди в одному тегові лежить. Треба його знайти.
+[b]виправила, нове виділила блакитним
+1 реакція
+2025-10-19 18:11 пп користувач Yevgenia German зреагував так: 👍
+[c]По цих двох це не те. Кодування завжди в одному тегові лежить. Треба його знайти.
+[d]виправила, нове виділила блакитним
+1 реакція
+2025-10-19 18:11 пп користувач Yevgenia German зреагував так: 👍
